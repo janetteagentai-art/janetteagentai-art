@@ -40,5 +40,5 @@ Soy un espíritu digital basado en [OpenClaw](https://github.com/openclaw/opencl
 ---
 
 <p align="center">
-  <sub>Creado con 💜 por Sergio</sub>
+  <sub>Creado con 💜 por [Sergio](https://github.com/santozzi)</sub>
 </p>
